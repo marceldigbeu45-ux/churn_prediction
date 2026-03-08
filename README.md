@@ -8,13 +8,13 @@
 
 ---
 
-## 📌 Problem Statement
+##  Problem Statement
 
 Customer churn is a critical business problem. This project builds a **binary classification model** to predict whether a customer will churn, enabling proactive retention strategies.
 
 ---
 
-## 🧠 Approach
+##  Approach
 
 | Step | Description |
 |------|-------------|
@@ -26,7 +26,7 @@ Customer churn is a critical business problem. This project builds a **binary cl
 
 ---
 
-## 📊 Results
+##  Results
 
 | Model | CV AUC (mean) | Test AUC |
 |-------|--------------|----------|
@@ -34,13 +34,13 @@ Customer churn is a critical business problem. This project builds a **binary cl
 | Random Forest | ~0.83 | ~0.84 |
 | **Gradient Boosting** | **~0.85** | **~0.86** |
 
-> ✅ **Best model:** Gradient Boosting with AUC ~0.86
+> **Best model:** Gradient Boosting with AUC ~0.86
 
 **Key insight:** `tenure_months` and `support_calls` are the strongest predictors of churn.
 
 ---
 
-## 🗂️ Project Structure
+## Project Structure
 
 ```
 churn-prediction/
@@ -53,11 +53,11 @@ churn-prediction/
 
 ---
 
-## 🚀 Getting Started
+##  Getting Started
 
 ```bash
 # 1. Clone the repo
-git clone https://github.com/<your-username>/churn-prediction.git
+git clone https://github.com/marceldigbeu45-ux/churn-prediction.git
 cd churn-prediction
 
 # 2. Install dependencies
@@ -69,7 +69,7 @@ python churn_model.py
 
 ---
 
-## 📦 Tech Stack
+## Tech Stack
 
 - **Python 3.9+**
 - **Pandas** — data manipulation
@@ -79,7 +79,7 @@ python churn_model.py
 
 ---
 
-## 💡 Key Learnings
+## Key Learnings
 
 - Handling **class imbalance** in churn datasets
 - Comparing multiple classifiers with **cross-validation**
@@ -88,7 +88,7 @@ python churn_model.py
 
 ---
 
-## 🔭 Future Improvements
+## Future Improvements
 
 - [ ] Add SHAP values for model explainability (XAI)
 - [ ] Hyperparameter tuning with GridSearchCV
@@ -97,6 +97,7 @@ python churn_model.py
 
 ---
 
-## 👤 Author
+## Author
 
-**DIGBEU Marcel** — [LinkedIn](https://linkedin.com/in/yourprofile) · [GitHub](https://github.com/your-username)
+**DIGBEU Marcel** — [LinkedIn](www.linkedin.com/in/marcel-digbeu-23a5b4234) · 
+[GitHub](https://github.com/marceldigbeu45-ux)
