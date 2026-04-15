@@ -1,8 +1,6 @@
-# ============================================================
 #  Customer Churn Prediction — ML Pipeline
 #  Author  : DIGBEU Marcel
 #  Stack   : Python · Scikit-learn · Pandas · Matplotlib
-# ============================================================
 
 import pandas as pd
 import numpy as np
@@ -99,7 +97,7 @@ for name, model in models.items(): #Iterating through the models
 # Best model
 best_name = max(results, key=lambda k: results[k]["auc"])
 best      = results[best_name]
-print(f"\n✅ Best model : {best_name}  (AUC = {best['auc']:.3f})\n") 
+print(f"\n Best model : {best_name}  (AUC = {best['auc']:.3f})\n") 
 print(classification_report(y_test, best["y_pred"], target_names=["No Churn", "Churn"])) #Classification report
 
 # ─────────────────────────────────────────
@@ -133,4 +131,4 @@ axes[2].set_xlabel("Importance")
 plt.tight_layout() #Adjusting the layout
 plt.savefig("churn_results.png", dpi=150, bbox_inches="tight") #Saving the visualisations
 plt.show()#Showing the visualisations
-print("\n📊 Visualization saved → churn_results.png") #Saving the visualisations
+print("\n Visualization saved → churn_results.png") #Saving the visualisations
